@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
+
+
+
+body {
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  background-color: #12355B;
+  color: #cadeef;
+  text-align: center;
+}
+
+h1 {
+    font-family: 'DM Serif Text', serif;
+    /* font-size: 4em; */
+}
+
+h2 {
+    font-family: 'DM Serif Text', serif;
+    /* font-size: 4em; */
+}
+
+a {
+  color: #DE1A1A;
+  font-weight: bold;
+  text-decoration:solid;
+}
+
+a:hover {
+  color:bisque;
+  text-decoration: none;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.btn-def {
+  background-color: #DE1A1A;
+  color: #cadeef;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-top: 24px;
+  display: inline-block;
+}
+
+.card {
+  background: #083D77;
+  padding: 30px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+  border-radius: 16px;
+  margin-top: 24px;1
+}
+
+.container {
+  width: 500px;   /* This sets the width */
+  margin: 0 auto; /* This automatically sets left/right margins */
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.img-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: bottom;
+}
